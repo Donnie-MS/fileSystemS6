@@ -12,6 +12,10 @@ public class Carpeta implements IElemento{
         this.nombre = nombre;
     }
 
+    public void agregarElemento(IElemento unIElemento) {
+        elementos.add(unIElemento);
+    }
+
     @Override
     public String nombre() {
         return this.nombre;
@@ -32,6 +36,7 @@ public class Carpeta implements IElemento{
 
     @Override
     public void mostrar(Integer identacion) {
-
+        System.out.println(" ".repeat(identacion) + "└ " + nombre + " (" + this.tamanio() + "-Bytes)");
+        elementos.stream().forEach(e -> e.mostrar(identacion + 3));
     }
 }

@@ -9,5 +9,11 @@ public class FileSystem {
     public void agregarElemento(IElemento unIElemento) {
         elementos.add(unIElemento);
     }
-
+    
+    public void listar() {
+        elementos.stream().forEach(
+                e -> {
+                    e.mostrar(0);
+                });
+    }
 }

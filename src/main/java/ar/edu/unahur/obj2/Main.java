@@ -17,17 +17,21 @@ public class Main {
         Archivo file8 = new Archivo("Rap", "mp3", 300);
         Archivo file9 = new Archivo("Notas Rapidas", "txt", 120);
 
-        carpetaAN2.agregar(file9);
-        carpetaAN2.agregar(file8);
-        carpetaBN1.agregar(file7);
-        carpetaBN1.agregar(carpetaAN2);
-        carpetaBN1.agregar(file6);
-        carpetaBN1.agregar(file5);
-        carpetaAN1.agregar(file4);
-        carpetaAN1.agregar(file3);
-        root.agregar(file2);
-        root.agregar(file1);
-        root.agregar(carpetaAN1);
-        root.agregar(carpetaBN1);
+        carpetaAN2.agregarElemento(file9);
+        carpetaAN2.agregarElemento(file8);
+        carpetaBN1.agregarElemento(file7);
+        carpetaBN1.agregarElemento(carpetaAN2);
+        carpetaBN1.agregarElemento(file6);
+        carpetaBN1.agregarElemento(file5);
+        carpetaAN1.agregarElemento(file4);
+        carpetaAN1.agregarElemento(file3);
+        root.agregarElemento(file2);
+        root.agregarElemento(file1);
+        root.agregarElemento(carpetaAN1);
+        root.agregarElemento(carpetaBN1);
+        
+        FileSystem fs = new FileSystem();
+        fs.agregarElemento(root);
+        fs.listar();
     }
 }
